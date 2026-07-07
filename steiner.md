@@ -54,7 +54,7 @@ section-titles: true
 ## Abordagens de Resolução
 1. **Algoritmos Exatos:**
     - Programação Dinâmica (Algoritmo de Dreyfus-Wagner).
-    - Complexidade Exponencial: Úteis apenas para poucos terminais.
+    - Complexidade Exponencial de $O(3^k \cdot v + 2^k \cdot v^2 + v \cdot (v + e) \cdot \log(v))$: Úteis apenas para poucos terminais.
 2. **Heurísticas e Aproximações:**
     - Necessárias para sistemas reais e grafos gigantes.
 
@@ -65,6 +65,9 @@ section-titles: true
     3. Mapear as arestas da MST de volta para os caminhos originais do grafo.
     4. Remover arestas redundantes (ciclos).
 - **Resultado:** A solução encontrada nunca será pior que o dobro (2x) da solução ótima.
+
+##
+![Etapas da heurística](./images/heuristica.png)
 
 # Parte 3: Engenharia, VLSI e Infraestrutura (Victor)
 
