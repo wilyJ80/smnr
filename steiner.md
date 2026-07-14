@@ -71,13 +71,10 @@ section-titles: true
 
 # Comparativo de Algoritmos
 
-- Brute Force
-
-- Exato / Programação Dinâmica
-
-- Aproximação (KMB)
-
-- Heurística (Greedy Local Search)
+- **Brute Force:** inviável para instâncias médias.
+- **Dreyfus–Wagner:** ótimo, mas exponencial no número de terminais.
+- **KMB:** aproximação com boa escalabilidade.
+- **Greedy:** rápido, porém sem garantia de aproximação.
 
 # Comparativo de Algoritmos
 ![Algoritmos](./images/plot.png)
