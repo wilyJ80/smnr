@@ -69,6 +69,19 @@ section-titles: true
 #
 ![Etapas da heurística](./images/heuristica.png)
 
+# Comparativo de Algoritmos
+
+- Brute Force
+
+- Exato / Programação Dinâmica
+
+- Aproximação (KMB)
+
+- Heurística (Greedy Local Search)
+
+# Comparativo de Algoritmos
+![Algoritmos](./images/plot.png)
+
 # Parte 3: Engenharia, VLSI e Infraestrutura 
 
 ## Steiner no Coração do Hardware (VLSI)
